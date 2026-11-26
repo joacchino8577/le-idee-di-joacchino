@@ -1,0 +1,12 @@
+Ciao! 🧊🍳 Ho creato un'app per noi: Le idee di Joacchino.
+Fai una foto al frigo e ti propone 3 ricette con quello che hai già in casa. Gratis, senza registrazione e senza pubblicità.
+
+👉 Apri questo link: https://IL-TUO-INDIRIZZO.vercel.app
+
+📲 Per installarla come app:
+• Android: apri il link con Chrome → menu ⋮ → "Installa app" (o "Aggiungi a schermata Home")
+• iPhone: apri il link con Safari → tasto Condividi → "Aggiungi alla schermata Home"
+
+Come si usa: scatta la foto, scegli se vuoi (max 15 minuti, zero cottura, piatto unico) e cucina! Avete 4 scatti al giorno: colazione, pranzo, merenda e cena 😄
+
+⚠️ Le foto vengono inviate e analizzate dal servizio AI di Google (Gemini). L'app non le salva, ma fotografate solo il cibo: niente persone, documenti o cose private. Calorie e tempi sono indicativi.

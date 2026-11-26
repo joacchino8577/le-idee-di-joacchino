@@ -1,0 +1,59 @@
+/* =============================================================
+   Stili globali: Tailwind CSS + i colori di SvuotaFrigo
+   ============================================================= */
+@import "tailwindcss";
+
+/* I nostri colori: dopo averli definiti qui si usano come classi,
+   es. bg-panna, text-salvia-scuro, bg-arancio ... */
+@theme {
+  --color-panna: #fbf7ef;
+  --color-panna-scuro: #f2ebdd;
+  --color-salvia: #9cb89a;
+  --color-salvia-chiaro: #e3ece1;
+  --color-salvia-scuro: #4f7350;
+  --color-arancio: #f08a3c;
+  --color-arancio-scuro: #d9712a;
+  --color-arancio-chiaro: #fde6d3;
+  --color-inchiostro: #2f3a2e;
+
+  --font-sans: ui-rounded, "SF Pro Rounded", "Nunito", "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+
+  /* Animazioni personalizzate */
+  --animate-galleggia: galleggia 2.4s ease-in-out infinite;
+  --animate-entra: entra 0.45s ease-out both;
+  --animate-dissolvi: dissolvi 0.5s ease-out both;
+}
+
+@keyframes galleggia {
+  0%, 100% { transform: translateY(0) rotate(-3deg); }
+  50% { transform: translateY(-14px) rotate(3deg); }
+}
+@keyframes entra {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes dissolvi {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+html, body, #root {
+  min-height: 100%;
+}
+
+body {
+  background-color: var(--color-panna);
+  color: var(--color-inchiostro);
+  font-family: var(--font-sans);
+  -webkit-tap-highlight-color: transparent; /* niente riquadro blu al tocco su Android */
+  overscroll-behavior-y: none;
+}
+
+/* Rispetta chi ha chiesto al telefono di ridurre le animazioni */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
